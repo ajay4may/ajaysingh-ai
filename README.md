@@ -22,15 +22,15 @@ I ship **production AI agents, MCP servers, and Cowork plugins** inside complex 
 
 | Project | Focus | Stack |
 | :--- | :--- | :--- |
-| **[`agentic-erp-harness`](https://github.com/ajay4may/agentic-erp-harness)** | Flagship Order-to-Cash harness: Python ERP MCP server, Semantic Ontology, SQL `EXPLAIN` & `SHA-256` idempotency guards, OpenAI Agents SDK + Google ADK adapters, and golden eval suite. | `Python` · `MCP` · `OpenAI SDK` · `Google ADK` · `SQL` |
-| **Cowork Plugins & Skills** *(Active Series)* | Modular plugins & reusable skills connecting Cowork agents to real enterprise ERP/ops workflows (starting with [`SO-Intake-Skill-`](https://github.com/ajay4may/SO-Intake-Skill-) + upcoming plugins). | `Cowork` · `MCP` · `Agent Skills` |
-| **[`Purchase-Order-Agent---ERP`](https://github.com/ajay4may/Purchase-Order-Agent---ERP)** | Stateless hosted order document parser (`POST /responses`), OCR/native routing, strict Pydantic JSON Schema contracts, `ArithmeticValidator`, privacy-safe telemetry, and Docker. | `Python 3.12` · `Responses API` · `Pydantic` · `Docker` |
-| **[`gh-manager-brief`](https://github.com/ajay4may/gh-manager-brief)** | GitHub CLI extension automating personalized executive workshop briefs. | `Python` · `GitHub CLI` |
+| **[`agentic-erp-harness`](https://github.com/ajaysingh-aierp/agentic-erp-harness)** | Flagship Order-to-Cash harness: Python ERP MCP server, Semantic Ontology, SQL `EXPLAIN` & `SHA-256` idempotency guards, OpenAI Agents SDK + Google ADK adapters, and golden eval suite. | `Python` · `MCP` · `OpenAI SDK` · `Google ADK` · `SQL` |
+| **Cowork Plugins & Skills** *(Active Series)* | Modular plugins & reusable skills connecting Cowork agents to real enterprise ERP/ops workflows (starting with [`SO-Intake-Skill-`](https://github.com/ajaysingh-aierp/SO-Intake-Skill-) + upcoming plugins). | `Cowork` · `MCP` · `Agent Skills` |
+| **[`Purchase-Order-Agent---ERP`](https://github.com/ajaysingh-aierp/Purchase-Order-Agent---ERP)** | Stateless hosted order document parser (`POST /responses`), OCR/native routing, strict Pydantic JSON Schema contracts, `ArithmeticValidator`, privacy-safe telemetry, and Docker. | `Python 3.12` · `Responses API` · `Pydantic` · `Docker` |
+| **[`gh-manager-brief`](https://github.com/ajaysingh-aierp/gh-manager-brief)** | GitHub CLI extension automating personalized executive workshop briefs. | `Python` · `GitHub CLI` |
 
 ---
 
 ### 🧠 AI Engineering Lingo · Speaking · Writing
 
-- **Author — [AI Engineering Lingo](https://www.linkedin.com/pulse/ai-engineering-lingo-ajay-kumar-singh-ghlce/):** Practical field guide to *Loop Engineering, Ralph Loops, Squads, Fleets, Harness Engineering, Hill Climbing (Evals), FDE,* and *Closed vs. Open Weights* — mapped to runnable code in [`docs/AI_ENGINEERING_LINGO.md`](https://github.com/ajay4may/agentic-erp-harness/blob/main/docs/AI_ENGINEERING_LINGO.md).
+- **Author — [AI Engineering Lingo](https://www.linkedin.com/pulse/ai-engineering-lingo-ajay-kumar-singh-ghlce/):** Practical field guide to *Loop Engineering, Ralph Loops, Squads, Fleets, Harness Engineering, Hill Climbing (Evals), FDE,* and *Closed vs. Open Weights* — mapped to runnable code in [`docs/AI_ENGINEERING_LINGO.md`](https://github.com/ajaysingh-aierp/agentic-erp-harness/blob/main/docs/AI_ENGINEERING_LINGO.md).
 - **Convergence 2026 (Miami Beach):** Speaker (*"Putting Agents to Work in ERP"*) & 4-hr hands-on **ERP MCP Workshop** co-host.
 - **Microsoft FastTrack TechTalk (2026):** Co-presenter (*"Copilot Cowork & Dynamics 365 ERP Apps Plugin"*).
