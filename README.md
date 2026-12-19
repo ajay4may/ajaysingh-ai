@@ -1,50 +1,36 @@
-# Hi, I'm Ajay Kumar Singh 👋
+# Ajay Kumar Singh
 
 **Principal Forward Deployed Engineer & AI Systems Architect** · New York, NY  
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-dax123-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dax123/)
-[![Anthropic Claude Certified](https://img.shields.io/badge/Anthropic-Claude%20API%20%26%20Claude%20Code-191919)](https://www.linkedin.com/in/dax123/)
-[![Azure Solutions Architect](https://img.shields.io/badge/Microsoft-Azure%20Solutions%20Architect-0078D4)](https://www.linkedin.com/in/dax123/)
+[![Anthropic Claude Certified](https://img.shields.io/badge/Anthropic-Claude%20API%20%26%20Code-191919)](https://www.linkedin.com/in/dax123/)
+[![Azure Solutions Architect](https://img.shields.io/badge/Azure-Solutions%20Architect-0078D4)](https://www.linkedin.com/in/dax123/)
 
-I embed directly with enterprise engineering and operations teams to turn fragile AI prototypes into **repeatable, production agentic systems** on top of mission-critical **ERP, Finance, and Supply Chain** estates—backed by **21+ years of enterprise architecture and Azure SQL performance engineering** (17+ years at Microsoft).
-
----
-
-### 🔧 What I Build
-
-- **Production Agent Harnesses & Evals:** Tool-use harnesses, deterministic financial/security guardrails, golden eval suites (*hill climbing*), and cost-aware multi-model orchestration.
-- **Open Agent Protocols & Context:** **Model Context Protocol (MCP)** servers, **Agent2Agent (A2A)** workflows, and semantic **Enterprise Ontologies** across **OpenAI Agents SDK**, **Google ADK**, **Anthropic Claude API**, and **Azure AI Foundry**.
-- **High-Scale ERP & Azure SQL Performance:** Query plan analysis, covering indexes, optimistic concurrency, idempotent writes, and latency/throughput tuning for Tier-1 ERP workloads (Dynamics 365 F&O / AX).
+I ship **production AI agents, MCP servers, and Cowork plugins** inside complex enterprise systems—combining hands-on agentic engineering with **21+ years of ERP architecture and Azure SQL performance optimization** (17+ yrs at Microsoft).
 
 ---
 
-### 🚀 Featured Open-Source Repositories
+### ⚡ Core Focus
 
-| Repository | What It Demonstrates | Key Stack |
+- **Production Agent Harnesses:** Taking Order-to-Cash, Procurement, and Finance workflows from fragile demos to repeatable production agents with guardrails, idempotency, and evals.
+- **Cowork Plugins & MCP Servers:** Building modular **Cowork plugins**, **Agent Skills**, and **MCP / A2A** toolsets that plug enterprise systems of record directly into AI workspaces.
+- **Multi-Stack AI Engineering:** Vendor-agnostic builds across **OpenAI Agents SDK**, **Google ADK**, **Anthropic Claude API/Code**, and **Azure AI Foundry**.
+- **High-Scale ERP & Azure SQL Performance:** Query plans, indexing, optimistic concurrency, and throughput tuning for mission-critical Dynamics 365 & Azure SQL workloads.
+
+---
+
+### 🚀 Featured Builds & Cowork Plugins
+
+| Project | Focus | Stack |
 | :--- | :--- | :--- |
-| **[`agentic-erp-harness`](https://github.com/ajay4may/agentic-erp-harness)** | Production Order-to-Cash reference harness: Python ERP MCP server, semantic ERP ontology, `EXPLAIN QUERY PLAN` & `SHA-256` idempotency guards, OpenAI Agents SDK + Google ADK adapters, and automated eval suite. | `Python` · `MCP` · `OpenAI Agents SDK` · `Google ADK` · `SQL` · `Evals` |
-| **[`Purchase-Order-Agent---ERP`](https://github.com/ajay4may/Purchase-Order-Agent---ERP)** | Stateless hosted order document parser (`POST /responses`) with OCR/native extractor routing, strict Pydantic v2 JSON Schema contracts, `ArithmeticValidator`, privacy-safe telemetry, and Docker packaging. | `Python 3.12` · `OpenAI Responses` · `Pydantic` · `Azure Document Intelligence` · `Docker` |
-| **[`gh-manager-brief`](https://github.com/ajay4may/gh-manager-brief)** | GitHub CLI extension generating personalized executive workshop briefs automatically. | `Python` · `GitHub CLI` |
+| **[`agentic-erp-harness`](https://github.com/ajay4may/agentic-erp-harness)** | Flagship Order-to-Cash harness: Python ERP MCP server, Semantic Ontology, SQL `EXPLAIN` & `SHA-256` idempotency guards, OpenAI Agents SDK + Google ADK adapters, and golden eval suite. | `Python` · `MCP` · `OpenAI SDK` · `Google ADK` · `SQL` |
+| **Cowork Plugins & Skills** *(Active Series)* | Modular plugins & reusable skills connecting Cowork agents to real enterprise ERP/ops workflows (starting with [`SO-Intake-Skill-`](https://github.com/ajay4may/SO-Intake-Skill-) + upcoming plugins). | `Cowork` · `MCP` · `Agent Skills` |
+| **[`Purchase-Order-Agent---ERP`](https://github.com/ajay4may/Purchase-Order-Agent---ERP)** | Stateless hosted order document parser (`POST /responses`), OCR/native routing, strict Pydantic JSON Schema contracts, `ArithmeticValidator`, privacy-safe telemetry, and Docker. | `Python 3.12` · `Responses API` · `Pydantic` · `Docker` |
+| **[`gh-manager-brief`](https://github.com/ajay4may/gh-manager-brief)** | GitHub CLI extension automating personalized executive workshop briefs. | `Python` · `GitHub CLI` |
 
 ---
 
-### 🧠 AI Engineering Lingo (Concept → Code)
+### 🧠 AI Engineering Lingo · Speaking · Writing
 
-Author of **[AI Engineering Lingo](https://www.linkedin.com/pulse/ai-engineering-lingo-ajay-kumar-singh-ghlce/)** — my practical field guide to modern agent engineering, mapped directly to runnable code in [`agentic-erp-harness/docs/AI_ENGINEERING_LINGO.md`](https://github.com/ajay4may/agentic-erp-harness/blob/main/docs/AI_ENGINEERING_LINGO.md):
-
-`Loop Engineering` · `Ralph Loops` · `Squads` · `Fleets` · `Harness Engineering` · `Hill Climbing (Evals)` · `Forward Deployed Engineering` · `Closed vs. Open Weights vs. Open Source Models`
-
----
-
-### 🎤 Speaking & Technical Writing
-
-- **Speaker & Workshop Co-Host — Convergence 2026 (Miami Beach):** *"Putting Agents to Work in ERP"* & 4-hour hands-on **Dynamics 365 ERP MCP** engineering workshop.
-- **Co-Presenter — Microsoft FastTrack TechTalk (2026):** *"Introducing Copilot Cowork and the Dynamics 365 ERP Apps Plugin"* (ERP MCP Server deep dive).
-- **Technical Deep Dives:** Multi-model runtime orchestration (*Single / Cascade / Critique*), agentic document extraction, and semantic *ERP Ontologies*.
-
----
-
-### 🛠 Technical Stack
-
-- **Agentic AI & Models:** OpenAI Responses API & Agents SDK · Google ADK & Gemini · Anthropic Claude API & Claude Code · Azure AI Foundry · Copilot Studio
-- **Protocols, Evals & Guardrails:** Model Context Protocol (MCP) · Agent2Agent (A2A) · Pydantic / JSON Schema · Golden Dataset Evals · Prompt-Injection & Policy Guardrails
-- **Systems, Data & Performance:** Python · SQL / Azure SQL Performance Tuning · Dynamics 365 F&O / AX · Microsoft Fabric · Docker · GitHub Actions CI
+- **Author — [AI Engineering Lingo](https://www.linkedin.com/pulse/ai-engineering-lingo-ajay-kumar-singh-ghlce/):** Practical field guide to *Loop Engineering, Ralph Loops, Squads, Fleets, Harness Engineering, Hill Climbing (Evals), FDE,* and *Closed vs. Open Weights* — mapped to runnable code in [`docs/AI_ENGINEERING_LINGO.md`](https://github.com/ajay4may/agentic-erp-harness/blob/main/docs/AI_ENGINEERING_LINGO.md).
+- **Convergence 2026 (Miami Beach):** Speaker (*"Putting Agents to Work in ERP"*) & 4-hr hands-on **ERP MCP Workshop** co-host.
+- **Microsoft FastTrack TechTalk (2026):** Co-presenter (*"Copilot Cowork & Dynamics 365 ERP Apps Plugin"*).
